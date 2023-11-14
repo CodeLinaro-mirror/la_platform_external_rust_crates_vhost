@@ -1,9 +1,0 @@
-{
-  "run": true,
-  "name-suffix": "_android",
-  "features": "default,vhost-user,vhost-user-slave",
-  "dep-suffixes": {
-    "bitflags": "-1.3.2",
-    "vm_memory": "_android"
-  }
-}
